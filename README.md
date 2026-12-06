@@ -1,4 +1,4 @@
-Hi, I'm Lionel 👋
+Hi, I'm Lionel
 
 Developer. I bring new practices to teams, and teach them:
 React, React Native, GitHub Actions, Terraform, and lately AI coding agents.
